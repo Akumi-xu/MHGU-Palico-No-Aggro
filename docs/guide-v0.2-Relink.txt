@@ -1,0 +1,19 @@
+随从猫无仇恨 v0.2-Relink · palico-no-aggro
+
+功能
+离线单人任务中，怪物不主动瞄准 AI 随从猫。主控猎猫仍是有效目标。随从猫可以攻击和支援，仍可能被范围攻击或固定路线的招式波及。启用后默认生效，无需调参。安装了 native-menu 时可在游戏内切换「随从猫无仇恨」。
+
+安装
+适用 MHGU 1.4.0 和支持原生 Runtime Mods ABI 17、ARM 回调及平台选库的 MHGUXX-Relink。Windows x64 与 Android ARM64 使用同一个 ZIP。退出游戏，备份旧模块，停用同功能旧插件。将 ZIP 解压到当前 Relink 数据根目录，合并 runtime_mods，启用 palico-no-aggro 后重启。无需另装 SDK，安装包不修改存档和启用清单。
+
+Windows 已在含 mh4g_gogmazios 的混装环境中用两只随从测试。未知的选目标或仇恨函数改动可能导致模组停用。Android 仅编译，未验证联机、全部怪物或特殊任务。卸载时停用并退出游戏，移走 runtime_mods/palico-no-aggro，按需恢复旧版。
+
+Palico No Aggro v0.2-Relink · palico-no-aggro
+
+Features
+In offline solo quests, monsters avoid directly targeting AI Palicoes. Player-controlled Prowlers remain valid targets. Companions can still attack and support the hunter. Area and fixed-path attacks can still hit them. No configuration is required. The optional native-menu module provides the “随从猫无仇恨” toggle.
+
+Installation
+Requires MHGU 1.4.0 and MHGUXX-Relink with native Runtime Mods ABI 17, ARM callbacks and platform-specific library selection. One ZIP covers Windows x64 and Android ARM64. Exit the game, back up the old module and disable any duplicate plugins. Extract the ZIP into the active Relink data root, merge runtime_mods, enable palico-no-aggro and restart. No separate SDK is required. The package leaves your saves and enable list untouched.
+
+Tested on Windows with two Palicoes and mh4g_gogmazios in a mixed setup. Unknown changes to targeting or aggro functions may disable the mod. Android was compiled only. Testing did not cover multiplayer, every monster or special quests. To uninstall, disable the mod, exit the game and move runtime_mods/palico-no-aggro out of the data root. Restore your backup if needed.
